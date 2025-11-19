@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fight Academy - MMA Training</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- CSS Customizado -->
+    <link rel="stylesheet" href="estilos.css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <i class="fas fa-fire"></i> FIGHT ACADEMY
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#sobre">Sobre</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#galeria">Galeria</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#depoimentos">Depoimentos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contato">Contato</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 hero-content">
+                    <h1 class="hero-title">Domine as Artes Marciais Mistas</h1>
+                    <p class="hero-subtitle">Treine com os melhores instrutores e transforme seu corpo e mente</p>
+                    <button class="btn btn-hero" id="btnSaibaMais">Saiba Mais</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre -->
+    <section id="sobre">
+        <div class="container">
+            <h2 class="section-title">Por que escolher a Fight Academy?</h2>
+            <div class="row mt-5">
+                <div class="col-md-4">
+                    <div class="feature-box">
+                        <div class="feature-icon">
+                            <i class="fas fa-dumbbell"></i>
+                        </div>
+                        <h4>Treinamento Completo</h4>
+                        <p>Técnicas de striking, grappling, wrestling e jiu-jitsu em um único lugar. Desenvolva todas as habilidades necessárias para se tornar um lutador completo.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-box">
+                        <div class="feature-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h4>Instrutores Qualificados</h4>
+                        <p>Aprenda com profissionais experientes e campeões de competições nacionais e internacionais. Nossa equipe está pronta para elevar seu nível.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-box">
+                        <div class="feature-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <h4>Resultados Comprovados</h4>
+                        <p>Mais de 500 alunos treinados, dezenas de campeões formados e uma comunidade forte e motivada. Faça parte dessa história de sucesso.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Galeria -->
+    <section id="galeria">
+        <div class="container">
+            <h2 class="section-title">Nossas Modalidades</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="img/Luta Muay Thai.jpg" class="card-img-top" alt="Muay Thai">
+                        <div class="card-body">
+                            <h5 class="card-title">Muay Thai</h5>
+                            <p class="card-text">A arte das oito armas. Desenvolva poder e técnica nos golpes em pé.</p>
+                            <button class="btn btn-details" data-card="1">Ver Detalhes</button>
+                            <div class="card-details" id="details-1">
+                                <p><strong>Horários:</strong> Seg, Qua, Sex - 18h às 19h30</p>
+                                <p><strong>Nível:</strong> Iniciante a Avançado</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="img/Jiu Jitsu Luta.jpg" class="card-img-top" alt="Jiu-Jitsu">
+                        <div class="card-body">
+                            <h5 class="card-title">Jiu-Jitsu</h5>
+                            <p class="card-text">A arte suave. Domine as técnicas de solo e finalizações.</p>
+                            <button class="btn btn-details" data-card="2">Ver Detalhes</button>
+                            <div class="card-details" id="details-2">
+                                <p><strong>Horários:</strong> Ter, Qui, Sáb - 19h às 20h30</p>
+                                <p><strong>Nível:</strong> Todos os níveis</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="img/mma.jpg" class="card-img-top" alt="MMA">
+                        <div class="card-body">
+                            <h5 class="card-title">MMA Completo</h5>
+                            <p class="card-text">Treinamento integrado de todas as modalidades para competição.</p>
+                            <button class="btn btn-details" data-card="3">Ver Detalhes</button>
+                            <div class="card-details" id="details-3">
+                                <p><strong>Horários:</strong> Seg a Sex - 20h às 21h30</p>
+                                <p><strong>Nível:</strong> Intermediário a Avançado</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Depoimentos -->
+    <section id="depoimentos" class="py-5" style="background: #f8f9fa;">
+        <div class="container">
+            <h2 class="section-title">O que dizem nossos alunos</h2>
+            <div id="carouselDepoimentos" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="text-center p-5">
+                            <img src="https://i.pravatar.cc/150?img=33" class="rounded-circle mb-3" alt="Aluno 1" width="100">
+                            <h5>Carlos Silva</h5>
+                            <p class="text-muted">Faixa Roxa de Jiu-Jitsu</p>
+                            <p class="lead">"Treino aqui há 3 anos e minha evolução foi incrível. Os professores são excepcionais e o ambiente é motivador!"</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="text-center p-5">
+                            <img src="https://i.pravatar.cc/150?img=45" class="rounded-circle mb-3" alt="Aluno 2" width="100">
+                            <h5>Marina Costa</h5>
+                            <p class="text-muted">Atleta de Muay Thai</p>
+                            <p class="lead">"Além de aprender defesa pessoal, ganhei condicionamento físico e confiança. Recomendo muito!"</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="text-center p-5">
+                            <img src="https://i.pravatar.cc/150?img=12" class="rounded-circle mb-3" alt="Aluno 3" width="100">
+                            <h5>Rafael Santos</h5>
+                            <p class="text-muted">Competidor de MMA</p>
+                            <p class="lead">"Estrutura de primeira, treinos intensos e uma equipe que te prepara para vencer. Sou campeão estadual!"</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselDepoimentos" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselDepoimentos" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contato">
+        <div class="container">
+            <h2 class="section-title">Inscreva-se Agora</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-6">
+                    <form id="formContato">
+                        <div class="mb-3">
+                            <input type="text" class="form-control" id="nome" placeholder="Seu Nome Completo" required>
+                            <small class="error-message" id="errorNome"></small>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" id="email" placeholder="Seu E-mail" required>
+                            <small class="error-message" id="errorEmail"></small>
+                        </div>
+                        <div class="mb-3">
+                            <input type="tel" class="form-control" id="telefone" placeholder="Seu Telefone" required>
+                            <small class="error-message" id="errorTelefone"></small>
+                        </div>
+                        <div class="mb-3">
+                            <select class="form-control" id="modalidade" required>
+                                <option value="">Escolha uma modalidade</option>
+                                <option value="muaythai">Muay Thai</option>
+                                <option value="jiujitsu">Jiu-Jitsu</option>
+                                <option value="mma">MMA Completo</option>
+                                <option value="todos">Todas as Modalidades</option>
+                            </select>
+                            <small class="error-message" id="errorModalidade"></small>
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" id="mensagem" rows="4" placeholder="Deixe uma mensagem (opcional)"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-submit">Enviar Inscrição</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Fight Academy</h5>
+                    <p>Transformando vidas através das artes marciais desde 2015.</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Rua das Lutas, 123 - São Paulo, SP</p>
+                    <p><i class="fas fa-phone"></i> (11) 98765-4321</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <h5>Siga-nos</h5>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                    <div class="team-section mt-4">
+                        <h6>Desenvolvido por</h6>
+                        <div class="team-member">
+                            <img src="img/Matheus.png" alt="Matheus" class="team-photo">
+                            <i class="fab fa-linkedin"></i>
+                            <a href="https://www.linkedin.com/in/matheus-henrique-da-silva-7340b5253/" target="_blank" class="dev-link">Matheus Henrique da Silva</a>
+                        </div>
+                        <div class="team-member">
+                            <img src="img/5a9a54aa-4acc-400a-98b2-e004c458bb73-_1_.png" alt="Guilherme" class="team-photo">
+                            <i class="fab fa-linkedin"></i>
+                            <a href="LINKEDIN_DO_AMIGO_AQUI" target="_blank" class="dev-link">Guilherme Gouveia Ribeiro</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <p class="text-center mb-0">&copy; 2025 Fight Academy. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- jQuery -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <!-- Bootstrap JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+    <!-- JS Customizado -->
+    <script src="script.js"></script>
+</body>
+</html>
